@@ -1,3 +1,6 @@
 # The TestFlight beta has ended: old beta links go to the home page.
 /beta       /  301
 /beta.html  /  301
+# Reporting a store pack: people open /report, the app opens /report/<pack id>.
+/report    https://humfut-creators.nullbytes.app/report           302
+/report/*  https://humfut-creators.nullbytes.app/report/:splat    302
