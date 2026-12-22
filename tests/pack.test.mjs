@@ -156,14 +156,32 @@ test('packs the app hides are 404', async () => {
     'no file': [[sounds({ file: undefined })]],
     'unsafe file path': [[sounds({ file: file('../x') })]],
     'wrong block': [[sounds({ theme: {} })]],
-    'bad colour': [[sounds({ cover: { emoji: 'x', color: 'constructor' } })]],
   };
   for (const [name, [packs, extra]] of Object.entries(cases)) {
     assert.equal((await show('christmas', packs, extra)).response.status, 404, name);
   }
   const block = theme().theme;
-  for (const change of [{ tapEffect: 'lasers' }, { padStyle: 'candy' }, { overlay: {} }, { tile3x: null }]) {
+  for (const change of [{ overlay: {} }, { tile3x: null }]) {
     assert.equal((await show('frost', [theme({ theme: { ...block, ...change } })])).response.status, 404, JSON.stringify(change));
+  }
+});
+
+test('a theme set with an unknown tap effect is still shown', async () => {
+  const { response } = await show('frost', [theme({ theme: { ...theme().theme, tapEffect: 'lasers' } })]);
+  assert.equal(response.status, 200);
+});
+
+test('a theme set with an unknown Pad style is still shown', async () => {
+  const { response } = await show('frost', [theme({ theme: { ...theme().theme, padStyle: 'velvet' } })]);
+  assert.equal(response.status, 200);
+});
+
+test('an unknown cover colour is drawn neutral and never reaches the page', async () => {
+  for (const color of ['plum', 'constructor', '"><script>']) {
+    const { response, html } = await show('christmas', [sounds({ cover: { emoji: '🎄', color } })]);
+    assert.equal(response.status, 200);
+    assert.ok(html.includes('class="pack-cover pack-neutral"'));
+    assert.ok(!html.includes(`pack-${color}`));
   }
 });
 

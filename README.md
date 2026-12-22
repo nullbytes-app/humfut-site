@@ -9,7 +9,7 @@ Marketing, Support and Privacy Policy pages for **HumFut: Sounds for Calls** (iO
 
 HumFut is live on the [App Store](https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274), and every App Store button goes there (the link has no country code, so Apple opens each visitor's own store).
 
-- `functions/`: the store pack pages at `/pack/<pack id>`, rendered from the store's signed catalogue (nothing to publish per pack; a taken-down pack disappears by itself). The rules in `functions/_lib/catalogue.js` follow the app's: a new tap effect or Pad style must be added there too.
+- `functions/`: the store pack pages at `/pack/<pack id>`, rendered from the store's signed catalogue (nothing to publish per pack; a taken-down pack disappears by itself). The rules in `functions/_lib/catalogue.js` follow the app's, except that unknown tap effects, Pad styles and cover colours do not hide a pack.
 - `.well-known/apple-app-site-association` and `_headers`: let `/pack/*` links open the app.
 
 The only server-side code is the pack pages; there are no environment variables or bindings. To preview locally: `npx wrangler pages dev .` To test: `node --test tests/*.test.mjs`

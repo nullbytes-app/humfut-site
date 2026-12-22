@@ -10,12 +10,9 @@ export const PRODUCTION_KEYS = {
   '6d7745b3bc510236': '/vhk5KQvkmXQxTe7HvsSt39sbVuPUyqXpPudE0axMow=',
 };
 
-// A theme set naming anything else is hidden, as in the app. When the app gains a tap effect or
-// Pad style, add it here too or that set's page reads "no longer in the store".
-const TAP_EFFECTS = ['water', 'swell', 'sheen', 'breath', 'sparkle', 'glow'];
-const PAD_STYLES = ['glass', 'lit', 'stitched', 'frosted', 'neon'];
-
-export const PAD_COLORS = ['orange', 'ochre', 'teal', 'blue', 'rose', 'olive'];
+// Unlike the app, a set's tap effect and Pad style and a cover's colour are not checked against
+// known lists: the page draws none of the first two, and an unknown colour is drawn neutral.
+const PAD_COLORS = ['orange', 'ochre', 'teal', 'blue', 'rose', 'olive'];
 
 const MAX_ENVELOPE = 512 * 1024;
 const MAX_PACK_FILE = 50 * 1024 * 1024;
@@ -78,7 +75,6 @@ const hasTiles = (block) => isPointSize(block.tileSizePt)
 function isAcceptableTheme(block) {
   if (!isObject(block) || !hasTiles(block)) return false;
   if (!isString(block.backgroundName) || !block.backgroundName) return false;
-  if (!TAP_EFFECTS.includes(block.tapEffect) || !PAD_STYLES.includes(block.padStyle)) return false;
   const o = block.overlay;
   if (!present(o)) return true;
   return isObject(o) && isPointSize(o.sizePt)
@@ -99,8 +95,8 @@ function coverImageURL(block) {
 function acceptedPack(raw) {
   if (!isObject(raw) || !isValidID(raw.id) || present(raw.price) || !isString(raw.title)) return null;
   const { cover, kind } = raw;
-  if (!isObject(cover) || !isString(cover.emoji) || !PAD_COLORS.includes(cover.color)) return null;
-  const pack = { id: raw.id, kind, title: raw.title, emoji: cover.emoji, color: cover.color, sounds: [], soundCount: null, image: null };
+  if (!isObject(cover) || !isString(cover.emoji) || !isString(cover.color)) return null;
+  const pack = { id: raw.id, kind, title: raw.title, emoji: cover.emoji, color: PAD_COLORS.includes(cover.color) ? cover.color : 'neutral', sounds: [], soundCount: null, image: null };
   let mainFile;
   if (kind === 'theme') {
     if (present(raw.file) || present(raw.background) || !isAcceptableTheme(raw.theme)) return null;

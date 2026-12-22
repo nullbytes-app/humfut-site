@@ -23,6 +23,7 @@ div.pack-cover { display: grid; place-items: center; font-size: 120px; line-heig
 .pack-blue { background: var(--pad-blue); }
 .pack-rose { background: var(--pad-rose); }
 .pack-olive { background: var(--pad-olive); }
+.pack-neutral { background: var(--hairline); }
 .pack-plain { text-align: center; padding-block: var(--space-80); }
 .pack-plain .lede { margin-inline: auto; }
 .pack-plain .pack-actions { justify-content: center; }
