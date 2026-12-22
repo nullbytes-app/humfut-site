@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3777D8S4B3.com.nullbytes.humfut"],
+        "components": [{ "/": "/pack/*" }]
+      }
+    ]
+  }
+}
