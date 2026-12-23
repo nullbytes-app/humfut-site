@@ -6,8 +6,17 @@ Tap a sound and the person on the other end hears it: a laugh, applause, a "one 
 
 ## Key pages
 - [How to play sounds on a call on iPhone](https://humfut.nullbytes.app/how-to-play-sounds-on-a-call.html): step-by-step answer, limits and FAQ
+- [How to play music during a call on iPhone](https://humfut.nullbytes.app/play-music-on-a-call-on-iphone.html): background music and hold music, step by step
 - [HumFut home page](https://humfut.nullbytes.app/): overview of the app
 - [Where to find sounds](https://humfut.nullbytes.app/sounds.html): how to share a sound in from a website
 - [Support](https://humfut.nullbytes.app/support.html): setup, music and levels, sharing, backup, fixes
 - [Privacy Policy](https://humfut.nullbytes.app/privacy.html)
 - [App Store](https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274)
+
+## Quick facts
+- What it is: a soundboard for calls on iPhone. Sound effects, meme sounds, reactions, background music and typed messages spoken aloud, heard live by the other person.
+- Works on: Phone, FaceTime, WhatsApp, Zoom and other calls, during a call you are already on.
+- Needs: iPhone with iOS 26 or later. There is an Apple Watch app. No Android or browser version.
+- Price: free to download, first 3 calls free, then a one-time purchase (not a subscription).
+- Privacy: no accounts, no ads and no tracking. It never uses the microphone and never records a call, and your sounds are never uploaded. Details are in the Privacy Policy.
+- Maker: nullBytes (https://nullbytes.app). Support: https://humfut.nullbytes.app/support.html
