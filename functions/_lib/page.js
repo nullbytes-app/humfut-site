@@ -3,7 +3,7 @@
 
 const SITE = 'https://humfut.nullbytes.app';
 const APP_ID = '6815140274';
-const FALLBACK_IMAGE = SITE + '/assets/icons/icon-512.png';
+const SHARE_IMAGE = SITE + '/assets/share.png';
 
 const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const esc = (text) => String(text).replace(/[&<>"']/g, (c) => ESCAPES[c]);
@@ -19,6 +19,7 @@ const HEADER = `<header class="nav">
       <a href="/#how-it-works">How it works</a>
       <a href="/#soundboard">Soundboard</a>
       <a href="/#add-sounds">Add sounds</a>
+      <a href="/#store">Store</a>
       <a href="/support.html">Support</a>
       <a href="/privacy.html">Privacy</a>
     </nav>
@@ -34,11 +35,11 @@ const HEADER = `<header class="nav">
         <button type="button" role="menuitemradio" aria-checked="false" data-set-theme="dark">Dark</button>
       </div>
     </div>
-    <a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-big">Get the app</span></span></a>
+    <a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-big">Get the app</span></span></a>
   </div>
 </header>`;
 
-const STORE_BADGE = `<a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-small">Download on the</span><span class="hf-store-big">App Store</span></span></a>`;
+const STORE_BADGE = `<a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-small">Download on the</span><span class="hf-store-big">App Store</span></span></a>`;
 
 const FOOTER = `<footer class="hf-footer">
   <div class="wrap">
@@ -49,7 +50,7 @@ const FOOTER = `<footer class="hf-footer">
       <a href="/support.html">Support</a>
       <a href="/privacy.html">Privacy Policy</a>
       <a href="mailto:humfut-support@nullbytes.app">Contact</a>
-      <a class="js-appstore" href="https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274" target="_blank" rel="noopener">App Store</a>
+      <a class="js-appstore" href="https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274" target="_blank" rel="noopener">App Store</a>
     </nav>
     <span>© 2026 nullBytes.</span>
   </div>
@@ -60,7 +61,7 @@ const HEAD_LINKS = `<link rel="icon" type="image/png" sizes="32x32" href="/asset
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/tokens.css?v=da149e72">
 <link rel="stylesheet" href="/assets/components.css?v=da149e72">
-<link rel="stylesheet" href="/assets/site.css?v=70463862">
+<link rel="stylesheet" href="/assets/site.css?v=e8097e23">
 <link rel="stylesheet" href="/assets/pack.css?v=1">`;
 
 function layout({ title, head, main }) {
@@ -120,9 +121,9 @@ export function packPage(pack) {
   const url = `${SITE}/pack/${pack.id}`;
   const title = esc(pack.title);
   const description = esc(summary(pack));
-  const image = esc(pack.image ?? FALLBACK_IMAGE);
-  const side = pack.image ? 600 : 512;
-  const alt = pack.image ? `Cover of ${title}` : 'HumFut app icon';
+  const image = esc(pack.image ?? SHARE_IMAGE);
+  const [width, height] = pack.image ? [600, 600] : [1200, 630];
+  const alt = pack.image ? `Cover of ${title}` : 'HumFut, Soundboard for Calls';
   const head = `<meta name="description" content="${description}">
 <meta name="apple-itunes-app" content="app-id=${APP_ID}, app-argument=${url}">
 <link rel="canonical" href="${url}">
@@ -132,10 +133,10 @@ export function packPage(pack) {
 <meta property="og:title" content="${title} — HumFut">
 <meta property="og:description" content="${description}">
 <meta property="og:image" content="${image}">
-<meta property="og:image:width" content="${side}">
-<meta property="og:image:height" content="${side}">
+<meta property="og:image:width" content="${width}">
+<meta property="og:image:height" content="${height}">
 <meta property="og:image:alt" content="${alt}">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="${pack.image ? 'summary' : 'summary_large_image'}">
 <meta name="twitter:title" content="${title} — HumFut">
 <meta name="twitter:description" content="${description}">
 <meta name="twitter:image" content="${image}">

@@ -14,15 +14,18 @@
 <meta property="og:url" content="https://humfut.nullbytes.app/">
 <meta property="og:title" content="HumFut: soundboard app for iPhone calls, FaceTime and WhatsApp">
 <meta property="og:description" content="One tap, and they hear it. Reactions, your own sounds and background music for any call you're on.">
-<meta property="og:image" content="https://humfut.nullbytes.app/assets/icons/icon-512.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://humfut.nullbytes.app/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HumFut, Soundboard for Calls. FAAAH. Now you can say it on a call.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/tokens.css?v=da149e72">
 <link rel="stylesheet" href="assets/components.css?v=da149e72">
 <link rel="stylesheet" href="assets/mockups.css?v=da149e72">
-<link rel="stylesheet" href="assets/site.css?v=70463862">
+<link rel="stylesheet" href="assets/site.css?v=e8097e23">
 <link rel="prefetch" href="assets/gifs/confetti.gif" as="image">
 <link rel="prefetch" href="assets/gifs/rain.gif" as="image">
 <script>document.documentElement.classList.add('js');</script>
@@ -34,7 +37,7 @@
 {
  "@context": "https://schema.org",
  "@type": "MobileApplication",
- "name": "HumFut: Sounds for Calls",
+ "name": "HumFut: Soundboard for Calls",
  "alternateName": [
   "HumFut",
   "HumFut soundboard for calls"
@@ -49,14 +52,15 @@
   "Background music under your voice, with a level for the other person",
   "Import your own sounds from Files or share audio in from other apps",
   "Type a message and HumFut speaks it on the call",
+  "A Store with free sound packs, and theme sets for your Board",
   "Apple Watch app",
   "Never uses the microphone and never records a call"
  ],
  "url": "https://humfut.nullbytes.app/",
- "installUrl": "https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274",
- "downloadUrl": "https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274",
+ "installUrl": "https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274",
+ "downloadUrl": "https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274",
  "sameAs": [
-  "https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274"
+  "https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274"
  ],
  "image": "https://humfut.nullbytes.app/assets/icons/icon-512.png",
  "offers": {
@@ -169,6 +173,7 @@
       <a href="#how-it-works">How it works</a>
       <a href="#soundboard">Soundboard</a>
       <a href="#add-sounds">Add sounds</a>
+      <a href="#store">Store</a>
       <a href="support.html">Support</a>
     </nav>
     <div class="theme" data-theme-menu>
@@ -183,7 +188,7 @@
         <button type="button" role="menuitemradio" aria-checked="false" data-set-theme="dark">Dark</button>
       </div>
     </div>
-    <a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-big">Get the app</span></span></a>
+    <a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-big">Get the app</span></span></a>
   </div>
 </header>
 
@@ -197,7 +202,7 @@
       <p class="hx-sub">Tap a sound on your iPhone and whoever you’re talking to hears it. Works on Phone, FaceTime, WhatsApp, Zoom and any other call.</p>
       <p class="hx-sub">HumFut is a free-to-try iPhone app that plays sounds, reactions and background music into a call you’re already on, so the other person hears them live, mixed in with your voice, on Phone, FaceTime, WhatsApp, Zoom and other calls. <a href="how-to-play-sounds-on-a-call.html">How to play sounds on a call</a></p>
       <div class="hx-actions">
-        <a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-small">Download on the</span><span class="hf-store-big">App Store</span></span></a>
+        <a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-small">Download on the</span><span class="hf-store-big">App Store</span></span></a>
         <a class="hf-link" href="#how-it-works">See how it works</a>
       </div>
     </div>
@@ -385,7 +390,23 @@
 
 
 
-<section class="band band-surface" id="music">
+<section class="band band-surface" id="store">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 class="heading-xl">Free sound packs, ready to play.</h2>
+      <p class="lede">No sounds of your own yet? Open the Store in HumFut. Listen to every sound in a pack, then add it to your Library or straight onto your Board. Heart the ones you love, and send any pack to a friend as a link.</p>
+    </div>
+    <ul class="store-packs reveal">
+      <li><a href="/pack/christmas"><span class="store-cover" style="--pad:var(--pad-orange)" aria-hidden="true">🎄</span><b>Christmas</b><span>Sound pack</span></a></li>
+      <li><a href="/pack/new-year"><span class="store-cover" style="--pad:var(--pad-blue)" aria-hidden="true">🎆</span><b>New Year</b><span>Sound pack</span></a></li>
+      <li><a href="/pack/game-show"><span class="store-cover" style="--pad:var(--pad-teal)" aria-hidden="true">🥁</span><b>Game Show</b><span>Sound pack</span></a></li>
+      <li><a href="/pack/party"><span class="store-cover" style="--pad:var(--pad-rose)" aria-hidden="true">🎉</span><b>Party</b><span>Sound pack</span></a></li>
+    </ul>
+    <p class="store-note reveal">New packs are added over time. The Store has theme sets for your Board too: try any look first, and use it with Unlock.</p>
+  </div>
+</section>
+
+<section class="band band-canvas" id="music">
   <div class="wrap split">
     <div class="section-head reveal">
       <h2 class="heading-xl">Set the vibe under the whole call.</h2>
@@ -422,7 +443,7 @@
   </div>
 </section>
 
-<section class="band band-canvas" id="watch">
+<section class="band band-surface" id="watch">
   <div class="wrap split watch-split">
     <div class="watch-pair reveal" aria-hidden="true">
       <div class="watch">
@@ -451,28 +472,28 @@
 
 
 
-<section class="band band-surface" id="privacy">
+<section class="band band-canvas" id="privacy">
   <div class="wrap">
     <div class="section-head reveal">
       <h2 class="heading-xl">Private by design.</h2>
-      <p class="lede">HumFut adds sounds to your call and does nothing else with it. It doesn’t listen, record or send anything anywhere.</p>
+      <p class="lede">HumFut adds sounds to your call and does nothing else with it. It doesn’t listen, and it doesn’t record.</p>
     </div>
     <div class="trust">
       <article class="hf-feature reveal" data-ai-host><div class="hf-feature-head"><span class="hf-feature-icon"><span class="hf-ai" data-icon="mic-off"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="ai-nudge"><rect x="12" y="4" width="8" height="14" rx="4"/><path d="M7.5 15a8.5 8.5 0 0 0 17 0M16 23.5V28M12 28h8"/></g><path class="ai-draw ai-cut" d="M5 5l22 22" style="--len:31.2;--d:.15s"/><path class="ai-draw" d="M5 5l22 22" style="--len:31.2;--d:.15s"/></svg></span></span><h3>Never uses your microphone</h3></div><p>HumFut never records a call and never listens to one. It only adds the sounds you choose.</p></article>
-      <article class="hf-feature reveal" data-ai-host><div class="hf-feature-head"><span class="hf-feature-icon"><span class="hf-ai" data-icon="cloud-off"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="ai-nudge"><path d="M10 24.5h12.5a5 5 0 0 0 .6-9.96A7 7 0 0 0 9.6 15.2 4.7 4.7 0 0 0 10 24.5z"/></g><path class="ai-draw ai-cut" d="M5 5l22 22" style="--len:31.2;--d:.15s"/><path class="ai-draw" d="M5 5l22 22" style="--len:31.2;--d:.15s"/></svg></span></span><h3>Your sounds stay yours</h3></div><p>No analytics code in the app. Your sounds stay on your iPhone. <a href="privacy.html">Privacy Policy</a></p></article>
+      <article class="hf-feature reveal" data-ai-host><div class="hf-feature-head"><span class="hf-feature-icon"><span class="hf-ai" data-icon="cloud-off"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="ai-nudge"><path d="M10 24.5h12.5a5 5 0 0 0 .6-9.96A7 7 0 0 0 9.6 15.2 4.7 4.7 0 0 0 10 24.5z"/></g><path class="ai-draw ai-cut" d="M5 5l22 22" style="--len:31.2;--d:.15s"/><path class="ai-draw" d="M5 5l22 22" style="--len:31.2;--d:.15s"/></svg></span></span><h3>Your sounds stay yours</h3></div><p>Your sounds are never uploaded to us. The Store keeps counts, like downloads and hearts, that don’t say who you are. <a href="privacy.html">Privacy Policy</a></p></article>
       <article class="hf-feature reveal" data-ai-host><div class="hf-feature-head"><span class="hf-feature-icon"><span class="hf-ai" data-icon="eye-off"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="ai-blink"><path d="M3 16s4.8-8.5 13-8.5S29 16 29 16s-4.8 8.5-13 8.5S3 16 3 16z"/><circle cx="16" cy="16" r="3.5"/></g><path class="ai-draw ai-cut" d="M5 5l22 22" style="--len:31.2;--d:.15s"/><path class="ai-draw" d="M5 5l22 22" style="--len:31.2;--d:.15s"/></svg></span></span><h3>No account, no tracking</h3></div><p>No sign-in, no ads and no tracking of any kind.</p></article>
     </div>
     <div class="price reveal">
       <div>
         <h3 class="heading">Your first 3 calls are free.</h3>
-        <p>After that, one purchase lets the other person hear HumFut on every call, forever, and lets you put your own GIFs behind your Pads. No subscription. Building your library and trying sounds on your own speaker are always free.</p>
+        <p>After that, one purchase lets the other person hear HumFut on every call, forever, and lets you use themes and put your own GIFs behind your Pads. No subscription. Building your library and trying sounds on your own speaker are always free.</p>
       </div>
-      <a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-small">Download on the</span><span class="hf-store-big">App Store</span></span></a>
+      <a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-small">Download on the</span><span class="hf-store-big">App Store</span></span></a>
     </div>
   </div>
 </section>
 
-<section class="band band-canvas" id="faq">
+<section class="band band-surface" id="faq">
   <div class="wrap">
     <div class="section-head reveal">
       <h2 class="heading-xl">Quick answers.</h2>
@@ -489,10 +510,10 @@
   </div>
 </section>
 
-<section class="band band-surface closing">
+<section class="band band-canvas closing">
   <div class="wrap reveal">
     <h2 class="heading-xl">Your next call deserves a sound effect.</h2>
-    <a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-small">Download on the</span><span class="hf-store-big">App Store</span></span></a>
+    <a class="hf-store js-appstore" href="https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-apple"/></svg><span class="hf-store-lines"><span class="hf-store-small">Download on the</span><span class="hf-store-big">App Store</span></span></a>
   </div>
 </section>
 
@@ -510,7 +531,7 @@
       <a href="privacy.html">Privacy Policy</a>
       <a href="/report">Report a pack</a>
       <a href="mailto:humfut-support@nullbytes.app">Contact</a>
-      <a class="js-appstore" href="https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274" target="_blank" rel="noopener">App Store</a>
+      <a class="js-appstore" href="https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274" target="_blank" rel="noopener">App Store</a>
     </nav>
     <span>© 2026 nullBytes. HumFut is not affiliated with any site or app shown as an example.</span>
     <span class="footer-credits">Demo sounds, trimmed: applause by <a href="https://commons.wikimedia.org/wiki/File:277021_sandermotions_applause-2.wav">Sandermotions</a> (CC0); laughter by <a href="https://freesound.org/people/lonemonk/">lonemonk</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>; rimshot by <a href="https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_assorted_rimshots_-_Kdum-keesh.wav">Kevin MacLeod</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>; sad trombone by <a href="https://commons.wikimedia.org/wiki/File:Sad_Trombone.wav">Sad Tromboner</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span>
