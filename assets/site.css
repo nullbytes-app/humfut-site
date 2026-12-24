@@ -50,7 +50,7 @@ a:hover { color: var(--accent-press); }
 .theme-list button:hover { background: var(--accent-wash); }
 .theme-list button[aria-checked="true"] { color: var(--accent); font-weight: 600; }
 .theme-list button[aria-checked="true"]::before { content: ""; position: absolute; left: 13px; top: 50%; width: 9px; height: 5px; margin-top: -4px; border: solid currentColor; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
-@media (max-width: 760px) { .nav-links { display: none; } .nav .wrap { gap: var(--space-12); } .theme { margin-left: auto; } .nav .hf-store { flex: none; margin-left: 0; white-space: nowrap; } }
+@media (max-width: 960px) { .nav-links { display: none; } .nav .wrap { gap: var(--space-12); } .theme { margin-left: auto; } .nav .hf-store { flex: none; margin-left: 0; white-space: nowrap; } }
 
 /* Headings */
 .section-head { max-width: var(--width-text); margin-bottom: var(--space-40); }

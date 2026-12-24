@@ -61,7 +61,7 @@ const HEAD_LINKS = `<link rel="icon" type="image/png" sizes="32x32" href="/asset
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/tokens.css?v=da149e72">
 <link rel="stylesheet" href="/assets/components.css?v=da149e72">
-<link rel="stylesheet" href="/assets/site.css?v=e8097e23">
+<link rel="stylesheet" href="/assets/site.css?v=b610a31f">
 <link rel="stylesheet" href="/assets/pack.css?v=1">`;
 
 function layout({ title, head, main }) {
