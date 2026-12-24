@@ -5,7 +5,8 @@ Marketing, Support and Privacy Policy pages for **HumFut: Soundboard for Calls**
 - `index.html`, `sounds.html`, `how-to-play-sounds-on-a-call.html`, `play-music-on-a-call-on-iphone.html`, `support.html`, `privacy.html`: the pages (static HTML, no build step).
 - `404.html`: what Cloudflare Pages shows, with a 404, for an address that does not exist. Its links are root-relative because it can appear at any depth.
 - `assets/`: styles, scripts, icons, demo sounds, `share.png` (the picture in link previews, 1200 by 630), and `gifs/`: the two GIF Pad backgrounds in the phone mockups (our own drawings; each `.gif` has a `.jpg` key-frame still). Asset links carry `?v=<hash>` for cache busting.
-- `sitemap.xml`, `robots.txt`, `llms.txt`: for search engines and AI assistants.
+- `sitemap.xml`, `robots.txt`, `llms.txt`: for search engines and AI assistants. The sitemap also lists the two packs that stay in the store, Game Show and Party; take a pack's line out if it leaves.
+- Page addresses have no `.html`: Cloudflare Pages redirects `/support.html` to `/support`, so canonical tags, links and the sitemap use the short form. Old `.html` links keep working.
 - `_redirects`: Cloudflare Pages redirects. `/report` and `/report/<pack id>` open the report form, which is part of HumFut Studio. The TestFlight beta has ended, so the old `/beta` and `/beta.html` links go to the home page.
 
 HumFut is live on the [App Store](https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274), and every App Store button goes there (the link has no country code, so Apple opens each visitor's own store).

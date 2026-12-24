@@ -20,8 +20,8 @@ const HEADER = `<header class="nav">
       <a href="/#soundboard">Soundboard</a>
       <a href="/#add-sounds">Add sounds</a>
       <a href="/#store">Store</a>
-      <a href="/support.html">Support</a>
-      <a href="/privacy.html">Privacy</a>
+      <a href="/support">Support</a>
+      <a href="/privacy">Privacy</a>
     </nav>
     <div class="theme" data-theme-menu>
       <button type="button" class="theme-btn" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list" aria-label="Appearance: Light">
@@ -47,8 +47,8 @@ const FOOTER = `<footer class="hf-footer">
     <nav aria-label="Footer">
       <a href="/#how-it-works">How it works</a>
       <a href="/#add-sounds">How to add sounds</a>
-      <a href="/support.html">Support</a>
-      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/support">Support</a>
+      <a href="/privacy">Privacy Policy</a>
       <a href="mailto:humfut-support@nullbytes.app">Contact</a>
       <a class="js-appstore" href="https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274" target="_blank" rel="noopener">App Store</a>
     </nav>
