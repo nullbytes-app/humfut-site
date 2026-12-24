@@ -58,9 +58,9 @@ test('a sound pack shows its title, sounds, both buttons and link-preview tags',
   assert.equal(response.status, 200);
   assert.equal(response.headers.get('cache-control'), 'public, max-age=120');
   for (const text of ['<h1>Christmas</h1>', 'Ho ho ho!', 'Naughty list', '🎄', '2 sounds to play',
-    'href="humfut://pack/christmas"', 'https://apps.apple.com/app/humfut-sounds-for-calls/id6815140274',
+    'href="humfut://pack/christmas"', 'https://apps.apple.com/app/humfut-soundboard-for-calls/id6815140274',
     'property="og:title" content="Christmas — HumFut"', 'property="og:description"',
-    'property="og:image" content="https://humfut.nullbytes.app/assets/icons/icon-512.png"',
+    'property="og:image" content="https://humfut.nullbytes.app/assets/share.png"',
     'name="twitter:card"', 'name="twitter:title"', 'name="twitter:description"', 'name="twitter:image"']) {
     assert.ok(html.includes(text), text);
   }

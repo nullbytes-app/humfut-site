@@ -50,7 +50,7 @@ a:hover { color: var(--accent-press); }
 .theme-list button:hover { background: var(--accent-wash); }
 .theme-list button[aria-checked="true"] { color: var(--accent); font-weight: 600; }
 .theme-list button[aria-checked="true"]::before { content: ""; position: absolute; left: 13px; top: 50%; width: 9px; height: 5px; margin-top: -4px; border: solid currentColor; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
-@media (max-width: 760px) { .nav-links { display: none; } .nav .wrap { gap: var(--space-12); } .theme { margin-left: auto; } .nav .hf-store { flex: none; margin-left: 0; white-space: nowrap; } }
+@media (max-width: 960px) { .nav-links { display: none; } .nav .wrap { gap: var(--space-12); } .theme { margin-left: auto; } .nav .hf-store { flex: none; margin-left: 0; white-space: nowrap; } }
 
 /* Headings */
 .section-head { max-width: var(--width-text); margin-bottom: var(--space-40); }
@@ -257,6 +257,15 @@ html:not(.js) .board-controls { display: none; }
 .mock-stage .hf-float { position: absolute; bottom: 70px; left: -20px; transform: rotate(-3deg); z-index: 30; }
 @media (max-width: 900px) { .split { grid-template-columns: 1fr; } .split .mock-stage { order: -1; } }
 @media (max-width: 520px) { .mock-stage .hf-float { display: none; } }
+
+/* Store: packs link to their own pages */
+.store-packs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-24); }
+.store-packs a { display: grid; color: var(--ink); text-decoration: none; }
+.store-packs a:hover b { color: var(--accent); }
+.store-packs a > span:last-child { color: var(--muted); font-size: 15px; }
+.store-packs .store-cover { display: grid; place-items: center; aspect-ratio: 1; margin-bottom: var(--space-12); border-radius: var(--radius-card); background: var(--pad); box-shadow: var(--shadow-card); font-size: 72px; line-height: 1; }
+.store-note { margin: var(--space-24) 0 0; max-width: var(--width-text); color: var(--ink-2); font-size: 15px; }
+@media (max-width: 700px) { .store-packs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-16); } }
 
 /* Watch */
 .watch-split { grid-template-columns: auto 1fr; }
